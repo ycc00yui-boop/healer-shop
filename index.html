@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healer </title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, "Microsoft JhengHei", sans-serif;
+            background: #f5f6fa;
+            color: #222;
+        }
+
+        header {
+            background: #111827;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 28px;
+            background: white;
+            color: #5b4bb7;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .card h3 {
+            margin-top: 0;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* =========================
+           付款方式
+           ========================= */
+
+        #payment {
+            margin-top: 50px;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            line-height: 2;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        #payment h2 {
+            margin-top: 0;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding: 25px;
+            text-align: center;
+            background: #111827;
+            color: #aaa;
+        }
+
+        /* 手機版 */
+        @media (max-width: 768px) {
+
+            header {
+                padding: 15px 20px;
+            }
+
+            header h2 {
+                font-size: 20px;
+            }
+
+            nav a {
+                margin-left: 10px;
+                font-size: 14px;
+            }
+
+            .hero {
+                padding: 60px 20px;
+            }
+
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .products {
+                grid-template-columns: 1fr;
+            }
+
+            #payment {
+                margin-top: 40px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <h2>Healer</h2>
+
+    <nav>
+        <a href="#products">商品</a>
+        <a href="#payment">付款方式</a>
+    </nav>
+
+</header>
+
+
+<section class="hero">
+
+    <h1>Healer 帳號買賣</h1>
+
+    <p>
+        傳說帳號買賣<br>
+        700+ 現貨帳號，提供多種選擇<br>
+        大神、小神、高勝率、簡帳通通都有
+    </p>
+
+    <p>
+        預算不夠也別擔心！<br>
+        支持 0 利息分期
+    </p>
+
+    <a href="#products" class="btn">
+        瀏覽帳號
+    </a>
+
+</section>
+
+
+<div class="container" id="products">
+
+    <div class="section-title">
+
+        <h2>各種現貨</h2>
+
+        <p>
+            多種帳號，依照心願單、預算選擇心儀的帳號
+        </p>
+
+    </div>
+
+
+    <div class="products">
+
+        <div class="card">
+            <h3>⭐ 鹹酥雞現貨</h3>
+            <p>
+                付款方式：超商繳費、匯款、85、無卡
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⭐ Aa.現貨</h3>
+            <p>
+                付款方式：85、匯款、超商繳費
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⭐ 博弈現貨</h3>
+            <p>
+                付款方式：85、無卡、匯款
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⭐ 林傑現貨</h3>
+            <p>
+                付款方式：85、匯款、無卡
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⭐ 百鬼現貨</h3>
+            <p>
+                付款方式：85、匯款、超商繳費
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⭐ 現貨</h3>
+            <p>
+                付款方式：85、匯款、無卡
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⭐ 現貨</h3>
+            <p>
+                付款方式：85、匯款、無卡
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⭐ 現貨</h3>
+            <p>
+                付款方式：85、匯款、無卡
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⭐ 現貨</h3>
+            <p>
+                付款方式：85、匯款、無卡
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⭐ 現貨</h3>
+            <p>
+                付款方式：85、匯款、無卡
+            </p>
+        </div>
+
+    </div>
+
+
+    <!-- 付款方式放在商品最下面 -->
+
+    <div id="payment">
+
+        <h2>💳 付款方式</h2>
+
+        <p>
+            ✔ 85<br>
+            ✔ 匯款<br>
+            ✔ 無卡<br>
+            ✔ 超商繳費（711、全家）<br>
+            ✔ 0 利息分期
+        </p>
+
+        <p>
+            📌 分期以帳號老闆為主，
+            每個老闆分期規則不同，
+            交易前會說明清楚。
+        </p>
+
+    </div>
+
+</div>
+
+
+<footer>
+
+    Healer 傳說帳號買賣｜
+    請看完交易需知後再進行購買
+
+</footer>
+
+
+</body>
+</html>
